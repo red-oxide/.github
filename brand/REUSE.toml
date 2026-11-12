@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Chris Palmer <chris@red-oxide.org>
+# SPDX-License-Identifier: CC-BY-SA-4.0
+
+# Licensing for files that cannot carry a header. See https://reuse.software.
+# The red-oxide logo, mark and favicons are CC-BY-SA-4.0. The lettering is
+# Space Grotesk Bold converted to outlines (font: OFL-1.1, see LICENSES/).
+version = 1
+
+[[annotations]]
+SPDX-FileCopyrightText  = "2026 Chris Palmer <chris@red-oxide.org>"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+path                    = ["png/**", "favicon/**", "README.md"]

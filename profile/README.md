@@ -18,7 +18,7 @@ A self-hosted feed aggregator for news, podcasts and video. The server keeps you
 | Repo | What it is |
 | --- | --- |
 | [pressbox](https://github.com/red-oxide/pressbox) | `pressboxd` server, `pressbox-ctl`, and the iced desktop client |
-| [pressbox-darwin](https://github.com/red-oxide/pressbox-darwin) | Client for Apple platforms |
+| [pressbox-darwin](https://github.com/red-oxide/pressbox-darwin) | Client for Apple platforms (iPhone today; iPad and Mac planned) |
 | [pressbox-android](https://github.com/red-oxide/pressbox-android) | Client for Android |
 
 ### Desktop and Nix
@@ -26,8 +26,15 @@ A self-hosted feed aggregator for news, podcasts and video. The server keeps you
 | Repo | What it is |
 | --- | --- |
 | [birdland](https://github.com/red-oxide/birdland) | A Quickshell-based desktop shell suite |
-| [base24-themes](https://github.com/red-oxide/base24-themes) | Base24 color themes packaged as a Nix flake |
-| [devfmt](https://github.com/red-oxide/devfmt) | Nix flake for development formatting tooling |
+| [base24-themes](https://github.com/red-oxide/base24-themes) | Base24 color themes for Nix, with converters and NixOS/Home Manager modules that theme apps |
+| [rebar](https://github.com/red-oxide/rebar) | Declarative Steel plugins and config for Helix on Nix |
+
+### Tooling
+
+| Repo | What it is |
+| --- | --- |
+| [devfmt](https://github.com/red-oxide/devfmt) | One formatting setup for every repo here, built on treefmt-nix |
+| [github-workflows](https://github.com/red-oxide/github-workflows) | Reusable GitHub Actions workflows for these repos |
 
 ### Web
 

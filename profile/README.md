@@ -13,11 +13,11 @@
 
 ### pressbox
 
-A self-hosted feed aggregator for news, podcasts and video. The server keeps your feeds, read state and podcast queue in sync across every client.
+A self-hosted feed aggregator for news, podcasts and video. The server keeps your feeds, read state and podcast queue in sync across every client. Guide and screenshots at [pressbox.red-oxide.org](https://pressbox.red-oxide.org).
 
 | Repo | What it is |
 | --- | --- |
-| [pressbox](https://github.com/red-oxide/pressbox) | `pressboxd` server, `pressbox-ctl`, and the iced desktop client |
+| [pressbox](https://github.com/red-oxide/pressbox) | `pressboxd` server, `pressboxctl`, and the terminal and iced desktop clients |
 | [pressbox-darwin](https://github.com/red-oxide/pressbox-darwin) | Client for Apple platforms (iPhone today; iPad and Mac planned) |
 | [pressbox-android](https://github.com/red-oxide/pressbox-android) | Client for Android |
 
@@ -26,8 +26,14 @@ A self-hosted feed aggregator for news, podcasts and video. The server keeps you
 | Repo | What it is |
 | --- | --- |
 | [birdland](https://github.com/red-oxide/birdland) | A Quickshell-based desktop shell suite |
-| [base24-themes](https://github.com/red-oxide/base24-themes) | Base24 color themes for Nix, with converters and NixOS/Home Manager modules that theme apps |
+| [twinight](https://github.com/red-oxide/twinight) | Base24 color themes for Nix (formerly base24-themes), with converters and NixOS/Home Manager modules that theme apps |
 | [rebar](https://github.com/red-oxide/rebar) | Declarative Steel plugins and config for Helix on Nix |
+
+### Apps
+
+| Repo | What it is |
+| --- | --- |
+| [pound-by-pound](https://github.com/red-oxide/pound-by-pound) | Pound by Pound, an iPhone app for tracking weight toward a goal one milestone at a time, with weigh-ins from Apple Health |
 
 ### Tooling
 
